@@ -1,1 +1,0 @@
-Results of various tests conducted:
